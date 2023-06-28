@@ -23,11 +23,13 @@ Thinking through the main things to address before soft launch
 - Ameliorate most severe performance issues
    - Need to decide when we're ready 
 
-- QA effort before soft launch. 
+- QA effort before soft launch (MCS) 
+  - MCS QA effort 
   - Fix any new bugs from QA testing 
+  - Make it possible for Abe etc to add bugs
 
 - Soft Launch
-  - 
+  - BBQ event to get offers and needs?? / train people
   - Set up the users for soft launch and invite them
   - Manually load in service / product offers for soft launch.
 
@@ -58,6 +60,7 @@ Thinking through the main things to address before soft launch
 
 - Other features 
    - Filter by category
+   - Being able to edit
 
 ## Future 
 
