@@ -5,7 +5,7 @@ Thinking through the main things to address before soft launch
 
 - Switch backend service to auto restart on failure
 
-- Ensure there's a redirect from http://landcaretrade.com -> https://landcaretrade.com 
+- Ensure there's a redirect from http:// landcaretrade.com -> https://landcaretrade.com 
 
 - Get it working on mobile.
 
