@@ -3,27 +3,33 @@ Thinking through the main things to address before soft launch
 
 ## Soft Launch related (prioritized order)
 
-- Switch backend service to auto restart on failure
+- System admin issues 
+   - Switch backend service to auto restart on failure
+   - Ensure there's a redirect from http://landcaretrade.com -> https://landcaretrade.com 
 
-- Ensure there's a redirect from http:// landcaretrade.com -> https://landcaretrade.com 
-
-- Get it working on mobile.
+- Get it working on mobile (not admin)
+   - Figure out which pages and issues dont work on mobile
+   - Fix those pages
 
 - Find and remove the last of the Swedish.
+   - There's the csv to review remaining issues
+   - Then need to hunt down any other Swedish 
 
 - Review and update aspects of transaction process to match the needs of LandCareTrade
+   - Fix any inconsistencies in wording around wants/offers selling/buying
+   - Get categories into site 
+   - Getting the right regions
 
-- Get categories into site 
-
-- Ameliorate most severe performance issues.
+- Ameliorate most severe performance issues
+   - Need to decide when we're ready 
 
 - QA effort before soft launch. 
+  - Fix any new bugs from QA testing 
 
-- Fix any new bugs from QA testing 
-
-- Set up the users for soft launch and invite them
-
-- Manually load in service / product offers for soft launch.
+- Soft Launch
+  - 
+  - Set up the users for soft launch and invite them
+  - Manually load in service / product offers for soft launch.
 
 
 ## Development effort 
@@ -49,6 +55,9 @@ Thinking through the main things to address before soft launch
 - Fix the admin screen problem (link that breaks the site) 
 
 - Do a launch announcement.
+
+- Other features 
+   - Filter by category
 
 ## Future 
 
