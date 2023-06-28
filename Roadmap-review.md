@@ -3,7 +3,9 @@ Thinking through the main things to address before soft launch
 
 ## Soft Launch related (prioritized order)
 
-- Switch backend to do auto restart
+- Switch backend service to auto restart on failure
+
+- Ensure there's a redirect from http://landcaretrade.com -> https://landcaretrade.com 
 
 - Get it working on mobile.
 
@@ -35,6 +37,9 @@ Thinking through the main things to address before soft launch
 - Get slack group going.
 
 - Test coverage/documentation
+
+- Set up centralized logging 
+
 
 
 ## Main Launch
